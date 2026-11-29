@@ -1,0 +1,15 @@
+{
+  "os": "Windows-10-10.0.19045-SP0",
+  "architecture": "AMD64",
+  "cpu": "Intel(R) Core(TM) i5-6300HQ CPU @ 2.30GHz",
+  "physical_cores": 4,
+  "logical_cores": 4,
+  "ram_bytes": 8501997568,
+  "python": "3.14.2",
+  "python_sqlite": "3.50.4",
+  "pocketbase": "pocketbase.exe version 0.40.6",
+  "aiohttp": "3.14.5",
+  "psutil": "7.2.2",
+  "endpoint": "http://127.0.0.1:8090",
+  "methodology_caveat": "The load generator and PocketBase share the host CPU and loopback network."
+}
